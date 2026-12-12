@@ -70,7 +70,7 @@
 
 &trackball_listener {
     scroller_y {
-      layers = <3>; // 縦スクロールレイヤー
+      layers = <2>; // 縦スクロールレイヤー
         input-processors = <
             // &scroll_runtime_input_processor
             &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT) // スクロール方向調整
