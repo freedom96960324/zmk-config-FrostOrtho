@@ -39,6 +39,16 @@
             bindings = <&mkp LCLK>;
             key-positions = <16 17>;
         };
+
+        ctrl-c {
+            bindings = <&kp LC(C)>;
+            key-positions = <5 6>;
+        };
+
+        ctrl-v {
+            bindings = <&kp LC(V)>;
+            key-positions = <6 7>;
+        };
     };
 
     macros {
