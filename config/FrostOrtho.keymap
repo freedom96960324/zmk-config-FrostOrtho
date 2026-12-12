@@ -120,7 +120,7 @@
 &kp Q             &kp W           &kp E         &kp R        &kp T                       &kp Y          &kp U      &lt 2 I         &kp O                &mt EXCL P
 &kp A             &kp S           &kp D         &kp F        &kp G                       &kp H          &lt 2 J    &kp K           &kp L                &mt QUESTION MINUS
 &mt LEFT_SHIFT Z  &kp X           &kp C         &lt 4 V      &kp B                       &kp N          &kp M      &kp COMMA       &mt UP_ARROW PERIOD  &kp LC(V)
-&kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp LEFT_ALT  &lt 1 SPACE  &kp SPACE  &lt 3 ENTER      &kp BACKSPACE  &kp ENTER  &kp LEFT_ARROW  &kp DOWN_ARROW       &kp RIGHT_ARROW
+&kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp LEFT_ALT  &lt 1 SPACE  &kp SPACE  &lt 3 ENTER      &kp BACKSPACE  &kp ENTER  &kp LEFT_ARROW  &kp DOWN_ARROW       &mt LC(C) RIGHT_ARROW
             >;
 
             sensor-bindings = <&scroll_up_down>, <&rsr_trans>;
