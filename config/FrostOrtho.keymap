@@ -114,7 +114,7 @@
             bindings = <
 &kp Q             &kp W           &kp E         &kp R        &kp T                         &kp Y          &lt 5 U    &lt 5 I    &kp O         &mt EXCL P
 &kp A             &kp S           &kp D         &kp F        &kp G                         &kp H          &lt 3 J    &kp K      &kp L         &mt QUESTION MINUS
-&mt LEFT_SHIFT Z  &kp X           &kp C         &lt 6 V      &lt 5 B                       &kp N          &kp M      &kp COMMA  &kp PERIOD    &kp RC(V)
+&mt LEFT_SHIFT Z  &kp X           &kp C         &lt 6 V      &kp B                         &kp N          &kp M      &kp COMMA  &kp PERIOD    &kp RC(V)
 &kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp LEFT_ALT  &lt 1 SPACE  &lt 2 SPACE  &lt 4 ENTER      &kp BACKSPACE  &kp ENTER  &kp SPACE  &kp CAPSLOCK  &kp RC(C)
             >;
 
@@ -123,10 +123,10 @@
 
         number {
             bindings = <
-&kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5              &kp F1         &kp F2     &kp F3  &kp F4   &kp F5
-&kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0              &kp F6         &kp F7     &kp F8  &kp F9   &kp F10
-&kp F1        &kp F2        &kp F3        &kp F4        &kp F5                    &trans         &trans     &trans  &kp F11  &kp F12
-&kp F6        &kp F7        &kp F8        &trans        &trans        &trans      &kp BACKSPACE  &kp ENTER  &trans  &trans   &kp ESCAPE
+&kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5              &kp CARET         &kp AMPERSAND      &kp PRCNT             &kp MINUS              &kp UNDER
+&kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0              &kp LESS_THAN     &kp GREATER_THAN   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp EQUAL
+&kp F1        &kp F2        &kp F3        &kp F4        &kp F5                    &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp BACKSLASH
+&kp F6        &kp F7        &kp F8        &trans        &trans        &trans      &kp BACKSPACE     &kp ENTER          &trans                &kp SLASH              &kp AT
             >;
 
             sensor-bindings = <&scroll_right_left>, <&rsr_trans>;
@@ -165,7 +165,7 @@
             sensor-bindings = <&scroll_up_down>, <&rsr_trans>;
         };
 
-        layer_5 {
+        scroll {
             bindings = <
 &trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans  &trans  &trans
@@ -185,15 +185,6 @@
             >;
 
             sensor-bindings = <&scroll_up_down>, <&rsr_trans>;
-        };
-
-        layer_7 {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans
-            >;
         };
     };
 };
